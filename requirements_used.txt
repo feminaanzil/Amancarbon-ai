@@ -1,0 +1,12 @@
+# Python 3.13.18 (linux)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
+statsmodels==0.15.0
+matplotlib==3.10.0
+openpyxl==3.1.5
+xgboost==3.4.1
+shap==0.54.1
+requests==2.34.2
+Pillow==13.0.0
